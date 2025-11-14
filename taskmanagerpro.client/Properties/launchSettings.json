@@ -1,0 +1,22 @@
+{
+  "profiles": {
+    "npm": {
+      "commandName": "npm",
+      "commandLineArgs": "run dev",
+      "environmentVariables": {
+        "NODE_ENV": "development"
+      },
+      "launchBrowser": true,
+      "launchUrl": "http://localhost:5173"
+    },
+    "vite": {
+      "commandName": "npm",
+      "commandLineArgs": "run dev",
+      "environmentVariables": {
+        "NODE_ENV": "development"
+      },
+      "launchBrowser": false,
+      "launchUrl": "http://localhost:5173"
+    }
+  }
+}

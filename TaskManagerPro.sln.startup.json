@@ -1,0 +1,13 @@
+{
+  "Version": 1,
+  "Projects": [
+    {
+      "Name": "TaskManagerPro.Server\\TaskManagerPro.Server.csproj",
+      "Action": "Start"
+    },
+    {
+      "Name": "taskmanagerpro.client\\taskmanagerpro.client.esproj", 
+      "Action": "Start"
+    }
+  ]
+}
